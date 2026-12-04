@@ -1,4 +1,5 @@
 # Controle de Presença no Escritório (60%)
+# Controle de Presença no Escritório (40%)
 
 Aplicação Streamlit para controle de presença no escritório com cálculo automático da meta de 60% de presença mensal, considerando feriados nacionais, estaduais e datas móveis.
 
